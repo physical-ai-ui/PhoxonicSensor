@@ -1,0 +1,32 @@
+structure:
+  periods: 7
+  d_si_nm: 112.0
+  d_sio2_nm: 265.0
+  d_cavity_nm: 556.0
+
+materials:
+  Si:
+    refractive_index: 3.46
+    density_g_cm3: 2.33
+    longitudinal_velocity: 8430.0
+
+  SiO2:
+    refractive_index: 1.46
+    density_g_cm3: 2.20
+    longitudinal_velocity: 5970.0
+
+  liquid:
+    refractive_index: 1.4650
+    density_g_cm3: null
+    longitudinal_velocity: 1325.0
+
+simulation:
+  optical:
+    frequency_min_THz: 185.0
+    frequency_max_THz: 192.0
+    points: 5000
+
+  acoustic:
+    frequency_min_GHz: 10.5
+    frequency_max_GHz: 14.0
+    points: 5000
